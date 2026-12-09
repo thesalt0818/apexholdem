@@ -1,0 +1,132 @@
+
+fx_h2_caocao.png
+size: 512,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fx_beam
+  rotate: false
+  xy: 0, 0
+  size: 64, 256
+  orig: 64, 256
+  offset: 0, 0
+  index: -1
+fx_smoke_00
+  rotate: false
+  xy: 66, 0
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+fx_smoke_01
+  rotate: false
+  xy: 196, 0
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+fx_smoke_02
+  rotate: false
+  xy: 326, 0
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+fx_smoke_03
+  rotate: false
+  xy: 0, 258
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+fx_smoke_04
+  rotate: false
+  xy: 130, 258
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+fx_smoke_05
+  rotate: false
+  xy: 260, 258
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+fx_smoke_06
+  rotate: false
+  xy: 0, 388
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+fx_smoke_07
+  rotate: false
+  xy: 130, 388
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+fx_smoke_08
+  rotate: false
+  xy: 260, 388
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+fx_smoke_09
+  rotate: false
+  xy: 0, 518
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+fx_smoke_10
+  rotate: false
+  xy: 130, 518
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+fx_smoke_11
+  rotate: false
+  xy: 260, 518
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+fx_smoke_12
+  rotate: false
+  xy: 0, 648
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+fx_smoke_13
+  rotate: false
+  xy: 130, 648
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+fx_smoke_14
+  rotate: false
+  xy: 260, 648
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+fx_smoke_15
+  rotate: false
+  xy: 0, 778
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+fx_spark
+  rotate: false
+  xy: 130, 778
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1

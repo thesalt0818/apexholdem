@@ -1,0 +1,139 @@
+
+fx_freespin_intro.png
+size: 512,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fx_explosion_00
+  rotate: false
+  xy: 258, 644
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+fx_explosion_01
+  rotate: false
+  xy: 0, 902
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+fx_explosion_02
+  rotate: false
+  xy: 130, 902
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+fx_explosion_03
+  rotate: false
+  xy: 260, 902
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+fx_explosion_04
+  rotate: false
+  xy: 0, 1032
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+fx_explosion_05
+  rotate: false
+  xy: 130, 1032
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+fx_explosion_06
+  rotate: false
+  xy: 260, 1032
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+fx_explosion_07
+  rotate: false
+  xy: 0, 1162
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+fx_explosion_08
+  rotate: false
+  xy: 130, 1162
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+fx_explosion_09
+  rotate: false
+  xy: 260, 1162
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+fx_explosion_10
+  rotate: false
+  xy: 0, 1292
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+fx_explosion_11
+  rotate: false
+  xy: 130, 1292
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+fx_explosion_12
+  rotate: false
+  xy: 260, 1292
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+fx_explosion_13
+  rotate: false
+  xy: 0, 1422
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+fx_explosion_14
+  rotate: false
+  xy: 130, 1422
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+fx_explosion_15
+  rotate: false
+  xy: 260, 1422
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+fx_flash
+  rotate: false
+  xy: 0, 386
+  size: 256, 256
+  orig: 256, 256
+  offset: 0, 0
+  index: -1
+fx_light_ray
+  rotate: false
+  xy: 0, 0
+  size: 384, 384
+  orig: 384, 384
+  offset: 0, 0
+  index: -1
+fx_ring
+  rotate: false
+  xy: 0, 644
+  size: 256, 256
+  orig: 256, 256
+  offset: 0, 0
+  index: -1

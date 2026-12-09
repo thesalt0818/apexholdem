@@ -1,0 +1,20 @@
+
+fx_coin_burst.png
+size: 128,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fx_coin
+  rotate: false
+  xy: 0, 0
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+fx_spark
+  rotate: false
+  xy: 0, 130
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1

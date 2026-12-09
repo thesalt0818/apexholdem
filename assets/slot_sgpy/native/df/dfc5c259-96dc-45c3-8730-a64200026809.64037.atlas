@@ -1,0 +1,125 @@
+
+fx_button_spin.png
+size: 512,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fx_aura
+  rotate: false
+  xy: 0, 0
+  size: 256, 256
+  orig: 256, 256
+  offset: 0, 0
+  index: -1
+fx_flame_00
+  rotate: false
+  xy: 258, 0
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+fx_flame_01
+  rotate: false
+  xy: 0, 258
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+fx_flame_02
+  rotate: false
+  xy: 130, 258
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+fx_flame_03
+  rotate: false
+  xy: 260, 258
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+fx_flame_04
+  rotate: false
+  xy: 0, 388
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+fx_flame_05
+  rotate: false
+  xy: 130, 388
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+fx_flame_06
+  rotate: false
+  xy: 260, 388
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+fx_flame_07
+  rotate: false
+  xy: 0, 518
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+fx_flame_08
+  rotate: false
+  xy: 130, 518
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+fx_flame_09
+  rotate: false
+  xy: 260, 518
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+fx_flame_10
+  rotate: false
+  xy: 0, 648
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+fx_flame_11
+  rotate: false
+  xy: 130, 648
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+fx_flame_12
+  rotate: false
+  xy: 260, 648
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+fx_flame_13
+  rotate: false
+  xy: 0, 778
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+fx_flame_14
+  rotate: false
+  xy: 130, 778
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+fx_flame_15
+  rotate: false
+  xy: 260, 778
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
