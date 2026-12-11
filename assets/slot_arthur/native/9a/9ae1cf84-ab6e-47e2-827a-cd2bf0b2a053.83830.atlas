@@ -1,0 +1,139 @@
+
+fx_reel_anticipation.png
+size: 512,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fx_beam
+  rotate: false
+  xy: 260, 0
+  size: 64, 256
+  orig: 64, 256
+  offset: 0, 0
+  index: -1
+fx_flame_00
+  rotate: false
+  xy: 326, 0
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+fx_flame_01
+  rotate: false
+  xy: 0, 514
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+fx_flame_02
+  rotate: false
+  xy: 130, 514
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+fx_flame_03
+  rotate: false
+  xy: 260, 514
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+fx_flame_04
+  rotate: false
+  xy: 0, 644
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+fx_flame_05
+  rotate: false
+  xy: 130, 644
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+fx_flame_06
+  rotate: false
+  xy: 260, 644
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+fx_flame_07
+  rotate: false
+  xy: 0, 774
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+fx_flame_08
+  rotate: false
+  xy: 130, 774
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+fx_flame_09
+  rotate: false
+  xy: 260, 774
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+fx_flame_10
+  rotate: false
+  xy: 0, 904
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+fx_flame_11
+  rotate: false
+  xy: 130, 904
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+fx_flame_12
+  rotate: false
+  xy: 260, 904
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+fx_flame_13
+  rotate: false
+  xy: 0, 1034
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+fx_flame_14
+  rotate: false
+  xy: 130, 1034
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+fx_flame_15
+  rotate: false
+  xy: 260, 1034
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+fx_lightning
+  rotate: false
+  xy: 0, 0
+  size: 128, 512
+  orig: 128, 512
+  offset: 0, 0
+  index: -1
+fx_lightning_b
+  rotate: false
+  xy: 130, 0
+  size: 128, 512
+  orig: 128, 512
+  offset: 0, 0
+  index: -1

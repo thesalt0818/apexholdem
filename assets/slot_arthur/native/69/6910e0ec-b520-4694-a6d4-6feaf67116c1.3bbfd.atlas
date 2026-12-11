@@ -1,0 +1,27 @@
+
+fx_wild_expand.png
+size: 512,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fx_beam
+  rotate: false
+  xy: 386, 0
+  size: 64, 256
+  orig: 64, 256
+  offset: 0, 0
+  index: -1
+fx_flash
+  rotate: false
+  xy: 0, 386
+  size: 256, 256
+  orig: 256, 256
+  offset: 0, 0
+  index: -1
+fx_magic_circle
+  rotate: false
+  xy: 0, 0
+  size: 384, 384
+  orig: 384, 384
+  offset: 0, 0
+  index: -1

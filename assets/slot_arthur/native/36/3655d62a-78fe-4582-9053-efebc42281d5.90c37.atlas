@@ -1,0 +1,27 @@
+
+fx_win_symbol.png
+size: 256,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fx_flash
+  rotate: false
+  xy: 0, 0
+  size: 256, 256
+  orig: 256, 256
+  offset: 0, 0
+  index: -1
+fx_ring
+  rotate: false
+  xy: 0, 258
+  size: 256, 256
+  orig: 256, 256
+  offset: 0, 0
+  index: -1
+fx_spark
+  rotate: false
+  xy: 0, 516
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
